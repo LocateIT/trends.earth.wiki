@@ -194,3 +194,30 @@ print(ndviImages.clip(roi).getDownloadURL({
   region: countryGeom 
 }))
 ```
+
+### For google drive
+```sh
+Export.image.toDrive({image: ndviImages.clip(roi), scale: 30, description: id, fileNamePrefix: 'NDVI',
+    region: countryGeom , maxPixels: 1e10});
+```
+
+### For gee assets
+```sh
+Export.image.toAsset({
+  image:ndviImages.clip(roi),
+  maxPixels:1e12
+})
+```
+
+### For google cloud storage
+```sh
+Export.image.toCloudStorage({
+  image:ndviImages.clip(roi),
+  maxPixels:1e12,
+  scale:30,
+  bucket:'ldms',
+  region:countryGeom 
+}
+```
+
+
