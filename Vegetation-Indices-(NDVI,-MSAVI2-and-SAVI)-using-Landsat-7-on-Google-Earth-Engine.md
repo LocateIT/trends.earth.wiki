@@ -3,7 +3,7 @@ LDMS uses the following indices to quantify vegetation cover:
 2. Modified Soil Adjusted Vegetation Index (MSAVI2)
 3. Soil-adjusted Vegetation Index (SAVI)
 
-The following indices are computed using Google Earth Engine. To interact with the code visit [here](https://code.earthengine.google.com/996482146a6cf56481c645fd5e671679)
+The following indices are computed using Google Earth Engine. To interact with the code visit [here](https://code.earthengine.google.com/95d328555323534e28da67c4cc159c3d)
 
 DATA | Description
 -- | --
