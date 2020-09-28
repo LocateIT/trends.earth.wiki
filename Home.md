@@ -3,7 +3,7 @@
 QGIS plugin for OSS Land Degradation Monitoring Service (LDMS)
 
 
-![flow diagram](docs/resources/en/common/Land_degradation_oss_qgis.png "QGIS Plugin Flow Diagram")
+![flow diagram](https://github.com/LocateIT/trends.earth/raw/master/docs/resources/en/common/Land_degradation_oss_qgis.png "QGIS Plugin Flow Diagram")
 
 ### Plugin Modules
 
