@@ -220,4 +220,6 @@ Export.image.toCloudStorage({
 }
 ```
 
+***
 
+NB: A higher spatial resolution(30m) warrants a higher file storage size while a lower spatial resolution results in a smaller file storage size.
