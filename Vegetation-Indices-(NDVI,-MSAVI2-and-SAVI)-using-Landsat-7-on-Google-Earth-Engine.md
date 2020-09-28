@@ -1,3 +1,4 @@
+![vegetation indices](https://res.cloudinary.com/acemobile/image/upload/v1601321180/welcome_little_one.png)
 LDMS uses the following indices to quantify vegetation cover:
 1. Normalized Difference Vegetation Index (NDVI)
 2. Modified Soil Adjusted Vegetation Index (MSAVI2)
