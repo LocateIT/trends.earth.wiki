@@ -173,8 +173,8 @@ var msavi2_visualization = {
 ## Map Layers
 ```sh
 Map.addLayer(ndviImages.select('y2019').clip(roi), ndvi_visualization, 'NDVI_y2019')
-Map.addLayer(msavi2Images.select('y2019').clip(roi), savi_visualization, 'SAVI_y2019')
-Map.addLayer(saviImages.select('y2019').clip(roi), msavi2_visualization, 'MSAVI_y2019')
+Map.addLayer(saviImages.select('y2019').clip(roi), savi_visualization, 'SAVI_y2019')
+Map.addLayer(msavi2Images.select('y2019').clip(roi), msavi2_visualization, 'MSAVI_y2019')
 ```
 
 ***
